@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antigravity Browser Chat</title>
+  <link rel="stylesheet" href="/style.css">
+  <!-- Highlight.js for code syntax highlighting -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <!-- Marked.js for fast Markdown parsing -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <span class="logo-icon">🪐</span>
+          <span class="brand-text">Antigravity</span>
+        </div>
+        <button id="btnNewChat" class="btn-new-chat" title="Start a fresh chat">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+          New Chat
+        </button>
+      </div>
+
+      <div class="convs-heading">Recent Conversations</div>
+      <div id="conversationsList" class="convs-list"></div>
+
+      <div class="sidebar-footer">
+        <div id="connectionStatus" class="status-indicator">
+          <span class="status-dot"></span>
+          <span id="statusText">Connecting...</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Chat Workspace -->
+    <main class="chat-main">
+      <header class="top-nav">
+        <div class="active-conv-info">
+          <h2 id="activeChatTitle">Antigravity Assistant</h2>
+          <span id="activeChatId" class="conv-id-sub">Session active</span>
+        </div>
+      </header>
+
+      <section id="chatMessages" class="chat-messages">
+        <div class="welcome-card">
+          <h3>🪐 Welcome to Antigravity Browser Chat</h3>
+          <p>Interact directly with Antigravity AI from your web browser with real-time response streaming, chat history, and full code highlighting.</p>
+        </div>
+      </section>
+
+      <footer class="chat-input-area">
+        <form id="chatForm" class="input-form">
+          <textarea id="promptInput" placeholder="Ask Antigravity anything or request coding tasks..." rows="1"></textarea>
+          <button id="btnSubmit" type="submit" class="btn-send" title="Send message (Enter)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+        </form>
+      </footer>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
